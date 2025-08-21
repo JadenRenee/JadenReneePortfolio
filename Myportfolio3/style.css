@@ -1,0 +1,405 @@
+@font-face {
+  font-family: 'WeirdComic';
+  src: url('fonts/WeirdComic-z8va4.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'MarseilleFreeRegular';
+  src: url('fonts/MarseilleFreeRegular-MAXEB.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Cute Molly';
+  src: url('fonts/Cute\ Molly.otf') format('truetype');
+  font-weight: normal;
+  font-size: normal;
+}
+
+@font-face {
+  font-family: 'MiddleEarthPersonalUseRegular';
+  src: url('fonts/MiddleEarthPersonalUseRegular-axlP5.otf') format('opentype');
+  font-weight: normal;
+  font-size: normal;
+}
+
+.about-title {
+  font-family: 'WeirdComic', sans-serif;
+  font-size: 2.5rem;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.Neo-Knights-of-the-Arcanum-title {
+  font-family: 'MiddleEarthPersonalUseRegular', sans-serif;
+  font-size: 2.5rem;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.subtitle {
+  font-family: 'Times New Roman', Times,serif;
+  font-size: 1.5rem;
+  text-align: center;
+  margin-top: 10px;
+  color: #f5f3f3;
+}
+
+.contact-title {
+  font-family: 'WeirdComic', sans-serif;
+  font-size: 2.5rem;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.about-section {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.about-photo {
+  clip-path: ellipse(50% 50%);
+  max-width: 400px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to bottom right, #bba7df, #bba7df);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #333;
+}
+
+header {
+  position: relative;
+  background: #3b1c75;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.header-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 20px;
+  position: relative;
+}
+
+.top-right-menu {
+  position: absolute;
+  top: 20px;
+  right: 20px
+}
+
+.top-right-menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 1rem;
+}
+
+.top-right-menu a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.top-right-menu a:hover {
+  text-decoration: underline;
+}
+
+nav a {
+  margin: 0 1rem;
+  color: #fff;
+  text-decoration: none;
+}
+
+.art-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.art-grid img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+}
+
+.hidden {
+  display: none;
+}
+
+.insta-button {
+  background-color: #6d3447;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.insta-button:hover {
+  background-color: #350d1b;
+}
+
+.container {
+  display: flex;
+  min-height: 30vh;
+}
+
+.content {
+  flex-grow: 1;
+  padding: 20px;
+}
+
+.sidebar {
+ background-color: transparent;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+margin: 0;
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.sidebar a:hover {
+  text-decoration: underline;
+}
+
+
+.gallery-title {
+  font-family: 'WeirdComic', sans-serif;
+  text-align: center;
+  font-size: 2rem;
+  margin-top: 20px;
+  color: #333;
+}
+
+.album h2 {
+  font-family: 'MarseilleFreeRegular', sans-serif;
+  font-size: 2.2rem;
+  text-align: left;
+  margin-top: 40px;
+  color: #333;
+}
+
+section p {
+  font-family: 'Georgia', serif; 
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.site-title {
+  font-family: 'MarseilleFreeRegular', sans-serif;
+  font-size: 3rem;
+  text-align: center;
+  color: #f5f3f3;
+  margin-top: 20px;
+}
+
+.site-footer {
+  background-color: #3b1c75;
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+  font-size: 0.9rem;
+  margin-top: 40px;
+}
+
+.site-footer a {
+  color: #ffe;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+.page-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+.gallery-nav {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.gallery-nav button {
+  background-color: #974863;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.gallery-nav button:hover {
+  background-color: #974863;
+}
+
+.gallery button,
+#loadMoreBtn {
+  background-color: #6d3447;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  margin: 10px;
+  border-radius: 8px;
+  font-family: 'WeirdComic', sans-serif;
+  font-size: 1.1rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+.gallery button:hover,
+#loadMoreBtn:hover {
+  background-color: #974863;
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.album {
+  transition: opacity 0.3s ease;
+}
+
+.lightbox {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.9);
+  justify-content: center;
+  align-items: center;
+}
+
+.lightbox-img {
+  max-width: 90%;
+  max-height: 80%;
+  margin: auto;
+  display: block;
+}
+
+.close-btn {
+  position: absolute;
+  top: 30px;
+  right: 40px;
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.about-page {
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh;
+}
+
+.background-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom right, #bba7df, #bba7df);
+  z-index: 0;
+}
+
+.animated-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.animated-overlay img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.4;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.page-wrapper {
+  position: relative;
+  z-index: 2;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 0.4; }
+}
+
+@keyframes floatUpDown {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+.site-title {
+  animation: floatUpDown 3s ease-in-out infinite;
+  display: inline-block;
+}
+.album {
+  display: none;
+}
+
+button:focus {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}

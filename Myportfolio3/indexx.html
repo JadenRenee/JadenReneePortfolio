@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Art Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1 class="site-title">Jaden Renee's Art Portfolio</h1>
+    <nav class="top-right-menu">
+      <ul>
+        <li><a href="project.html">Project</a></li>
+        <li><a href="indexx.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </header>
+
+  <nav class="gallery">
+    <button onclick="showSection('character-design')">Character Design</button>
+    <button onclick="showSection('environments')">Environments</button>
+    <button onclick="showSection('prop design')">Prop Design</button>
+  </nav>
+
+  <main id="gallery" class="content">
+    <section id="character-design" class="album">
+      <h2>Character Design</h2>
+      <div class="art-grid">
+        <img src="spiderman_orig.jpg" alt="Character Design 1" width="200" height="292" />
+        <img src="R.jfif" alt="Character Design 2" width="300" height="46" />
+        <img src="superman_orig.jpg" alt="Character Design 3" width="200" height="307" />
+        <img src="flash1.jpeg" alt="Character Design 4" width="200" height="310" class="hidden" />
+      </div>
+      <button id="loadMoreBtn">Load More</button>
+    </section>
+
+    <section id="environments" class="album">
+      <h2>Environments</h2>
+      <div class="art-grid">
+        <img src="39608.jpg" alt="Background 1" width="300" height="169" />
+        <img src="39613.jpg" alt="Background 2" width="300" height="169" />
+      </div>
+    </section>
+
+    <section id="prop design" class="album">
+      <h2>Prop Design</h2>
+      <div class="art-grid">
+        <img src="IMG_8139.JPG" alt="Artwork 1" width="400" height="533" />
+        <img src="IMG_7158.JPG" alt="Artwork 2" width="400" height="620" />
+        <img src="IMG_8751.JPG" alt="Artwork 3" width="400" height="550" />
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Jaden Johnson. All rights reserved.</p>
+    <p>Contact: <a href="mailto:jadenrenee10@gmail.com">jadenrenee10@gmail.com</a></p>
+  </footer>
+
+  <div id="lightbox" class="lightbox">
+    <span class="close-btn" onclick="closeLightbox()">&times;</span>
+    <img class="lightbox-img" id="lightbox-img" src="" alt="Expanded Artwork">
+  </div>
+
+  <script>
+    function showSection(id) {
+      const sections = document.querySelectorAll('.album');
+      sections.forEach(section => {
+        section.style.display = 'none';
+      });
+
+      const target = document.getElementById(id);
+      if (target) {
+        target.style.display = 'block';
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      showSection('character-design');
+
+      const loadMoreBtn = document.getElementById("loadMoreBtn");
+      const hiddenImages = document.querySelectorAll("#character-design .hidden");
+
+      loadMoreBtn.addEventListener("click", () => {
+        hiddenImages.forEach(img => img.classList.remove("hidden"));
+        loadMoreBtn.style.display = "none";
+      });
+
+      const images = document.querySelectorAll(".art-grid img");
+      images.forEach(img => {
+        img.addEventListener("click", () => {
+          openLightbox(img.src);
+        });
+      });
+    });
+
+    function openLightbox(src) {
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImg = document.getElementById("lightbox-img");
+      lightboxImg.src = src;
+      lightbox.style.display = "flex";
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightbox").style.display = "none";
+    }
+  </script>
+</body>
+</html>
+
+  
+   
